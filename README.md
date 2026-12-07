@@ -20,8 +20,10 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/1c1327f9-af3d-42d7-bef6-f7c7f7beadc1" />
 
 Testbench Program
+<img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/96027e52-1206-417c-a76d-a81f7eb8bd43" />
 
 
 
@@ -29,6 +31,7 @@ Testbench Program
 ## Operation / Truth Table
 
 Register contents after each active clock edge (sin sequence = 1, 0, 1, 1)
+
 <img width="406" height="181" alt="image" src="https://github.com/user-attachments/assets/7a5c1c67-a5d5-4160-938b-3647f8630dd7" />
 
 ## Simulation Procedure
@@ -82,6 +85,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1651" height="785" alt="image" src="https://github.com/user-attachments/assets/c61c10bd-d6da-4a20-8941-f5a0e65b8e26" />
 
 
 
